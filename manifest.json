@@ -1,0 +1,26 @@
+{
+  "name": "code-search-tools-bundle",
+  "version": "1.0.0",
+  "components": [
+    {
+      "name": "fast-context",
+      "type": "skill",
+      "path": "skills/fast-context"
+    },
+    {
+      "name": "semble-search",
+      "type": "skill",
+      "path": "skills/semble-search"
+    },
+    {
+      "name": "ace-codebase-search",
+      "type": "skill",
+      "path": "skills/ace-codebase-search"
+    },
+    {
+      "name": "codegraph",
+      "type": "mcp",
+      "path": "mcp"
+    }
+  ]
+}
